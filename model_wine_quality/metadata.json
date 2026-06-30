@@ -1,0 +1,28 @@
+{
+  "cluster_features": [
+    "alcohol",
+    "volatile.acidity",
+    "sulphates",
+    "citric.acid",
+    "density"
+  ],
+  "supervised_features": [
+    "fixed.acidity",
+    "volatile.acidity",
+    "citric.acid",
+    "residual.sugar",
+    "chlorides",
+    "free.sulfur.dioxide",
+    "total.sulfur.dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "classification_rule": {
+    "0": "Rendah (quality <= 5)",
+    "1": "Baik (quality >= 6)"
+  },
+  "best_k": 3,
+  "random_state": 42
+}
